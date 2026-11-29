@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Świąteczna wskazówka</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 20px; background: #091f1e; color: #fff5dc; }
+main { width: min(100%, 720px); border: 1px solid #627b68; border-radius: 24px; overflow: hidden; background: #12332e; text-align: center; }
+h1 { margin: 0; padding: 32px 16px; font: 600 clamp(1.65rem, 5vw, 3rem)/1.15 Georgia, serif; text-wrap: balance; }
+svg { display: block; width: 100%; height: auto; }
+.car { animation: drive 7s linear infinite; }
+@keyframes drive { from { transform: translateX(-90px); } to { transform: translateX(731px); } }
+@media (prefers-reduced-motion: reduce) { .car { animation: none; transform: translateX(325px); } }
+</style>
+<main>
+<h1>Szukaj tam, gdzie powstają mosty.</h1>
+<svg viewBox="0 0 720 338" role="img" aria-label="Małe czerwone auto na ośnieżonym moście drogowym">
+<defs>
+<linearGradient id="sky" x2="0" y2="1" gradientUnits="objectBoundingBox">
+<stop stop-color="#122b3c"/><stop offset="1" stop-color="#406665"/>
+</linearGradient>
+</defs>
+<rect width="720" height="338" fill="url(#sky)"/>
+<circle cx="584" cy="66" r="33" fill="#ffe7ad"/>
+<path d="M27 82h2m53-43h2m53 54h2m45-61h2m54 34h2m83-43h2m50 76h2m91-70h2m35 79h2m111-73h2m31 60h2" stroke="#fff4d6" stroke-width="4" stroke-linecap="round"/>
+<path d="M0 211 111 107 194 172 279 114 395 197 495 130 565 183 651 112 720 169V338H0Z" fill="#658780"/>
+<path d="m73 142 38-35 40 32-30-7-12 11-9-8zm176-8 30-20 38 27-33-11-11 12zm369 7 33-29 38 31-36-10-9 10z" fill="#d5e9e2"/>
+<path d="M0 225Q120 211 217 270L172 338H0ZM720 228Q604 219 513 270L552 338H720Z" fill="#d5e9e2"/>
+<path d="M217 270Q360 240 513 270L552 338H172Z" fill="#315d6b"/>
+<path d="M263 301h84m42 15h92m-244 12h48" stroke="#86aeb6" stroke-width="3" stroke-linecap="round"/>
+<path d="M132 284Q240 161 360 267Q480 161 588 284" fill="none" stroke="#193533" stroke-width="16"/>
+<path d="M132 284Q240 161 360 267Q480 161 588 284" fill="none" stroke="#aebfba" stroke-width="8"/>
+<path d="M176 225v23m72-23v-6m64 6v8m96-8v8m64-8v-6m72 6v23m-184-18v52" stroke="#193533" stroke-width="8"/>
+<path d="M0 212H720V234H0Z" fill="#263a3e"/>
+<path d="M0 235H720M0 211H720" stroke="#d5e9e2" stroke-width="5"/>
+<path d="M0 222H720" stroke="#eaca87" stroke-width="2" stroke-dasharray="18 14"/>
+<g class="car">
+<path d="M5 203Q5 194 16 193l9-11h28l13 12q12 0 12 11v8H5Z" fill="#d84443"/>
+<path d="m22 193 7-8h21l9 8Z" fill="#bfe9eb"/>
+<path d="M39 185v8" stroke="#8a272c" stroke-width="3"/>
+<path d="M72 201h6" stroke="#fff0a6" stroke-width="5" stroke-linecap="round"/>
+<circle cx="20" cy="213" r="8" fill="#15252b"/><circle cx="63" cy="213" r="8" fill="#15252b"/>
+<circle cx="20" cy="213" r="3" fill="#b7c4bf"/><circle cx="63" cy="213" r="3" fill="#b7c4bf"/>
+</g>
+</svg>
+</main>
+</html>
