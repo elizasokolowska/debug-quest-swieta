@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Świąteczna misja</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; min-height: 100svh;
+    display: grid; place-items: center; padding: 24px 16px;
+    background: radial-gradient(ellipse at top, #24543c, #091e18 72%);
+    color: #fff7e8; font: 1.05rem/1.55 system-ui, sans-serif;
+  }
+  .dekoracje { position: fixed; inset: 0; overflow: hidden; pointer-events: none; }
+  .dekoracje span {
+    position: absolute; top: 0; left: var(--x); color: #ffd982;
+    font-size: var(--size); opacity: .75;
+    animation: opadanie var(--czas) var(--start) linear infinite;
+  }
+  @keyframes opadanie {
+    from { transform: translate3d(0,-10vh,0) rotate(-20deg); }
+    50% { transform: translate3d(var(--bok),48vh,0) rotate(24deg); }
+    to { transform: translate3d(0,110vh,0) rotate(-20deg); }
+  }
+  main {
+    position: relative; width: min(100%, 540px); padding: clamp(20px, 5vw, 36px);
+    text-align: center; background: #102e24; border: 1px solid #caa565;
+    border-radius: 24px; box-shadow: 0 20px 65px #0005;
+  }
+  h1 { font: 700 clamp(1.8rem, 7vw, 2.75rem)/1.15 Georgia, serif; margin: 0; }
+  p { margin: 14px 0 22px; }
+  summary {
+    width: fit-content; margin: auto; padding: 12px 20px; cursor: pointer;
+    background: #a32639; color: white; border-radius: 12px; font-weight: 700;
+    list-style: none;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary:focus-visible { outline: 3px solid #ffd982; outline-offset: 4px; }
+  details:not([open]) .ukryj, details[open] .odslon { display: none; }
+  img { display: block; max-width: 100%; max-height: 62vh; margin: 20px auto 0; border-radius: 12px; }
+  [hidden] { display: none; }
+  .blad { margin-bottom: 0; }
+  @media (prefers-reduced-motion: reduce) {
+    .dekoracje span { animation: none; top: var(--pozycja); }
+  }
+</style>
+</head>
+<body>
+<div class="dekoracje" aria-hidden="true"><span style="--x:0.0%;--size:18px;--czas:12s;--start:-3.1s;--bok:41px;--pozycja:59%">★</span>
+<span style="--x:4.2%;--size:28px;--czas:20s;--start:-15.8s;--bok:-61px;--pozycja:64%">✦</span>
+<span style="--x:8.3%;--size:29px;--czas:16s;--start:-9.8s;--bok:-85px;--pozycja:91%">★</span>
+<span style="--x:12.5%;--size:23px;--czas:14s;--start:-8.3s;--bok:-59px;--pozycja:42%">✦</span>
+<span style="--x:16.6%;--size:16px;--czas:10s;--start:-6.5s;--bok:-83px;--pozycja:50%">✧</span>
+<span style="--x:20.8%;--size:29px;--czas:13s;--start:-9.5s;--bok:50px;--pozycja:30%">★</span>
+<span style="--x:24.9%;--size:23px;--czas:17s;--start:-5.9s;--bok:-29px;--pozycja:60%">★</span>
+<span style="--x:29.1%;--size:29px;--czas:10s;--start:-8.4s;--bok:57px;--pozycja:84%">✦</span>
+<span style="--x:33.2%;--size:25px;--czas:12s;--start:-1.5s;--bok:0px;--pozycja:94%">✧</span>
+<span style="--x:37.4%;--size:29px;--czas:18s;--start:-9.2s;--bok:-37px;--pozycja:40%">★</span>
+<span style="--x:41.5%;--size:31px;--czas:19s;--start:-16.1s;--bok:44px;--pozycja:52%">✧</span>
+<span style="--x:45.7%;--size:31px;--czas:10s;--start:-2.5s;--bok:18px;--pozycja:55%">✧</span>
+<span style="--x:49.8%;--size:27px;--czas:12s;--start:-6.6s;--bok:10px;--pozycja:13%">★</span>
+<span style="--x:54.0%;--size:32px;--czas:20s;--start:-2.2s;--bok:-44px;--pozycja:68%">★</span>
+<span style="--x:58.1%;--size:31px;--czas:15s;--start:-11.0s;--bok:35px;--pozycja:7%">★</span>
+<span style="--x:62.3%;--size:28px;--czas:21s;--start:-13.6s;--bok:-42px;--pozycja:66%">✦</span>
+<span style="--x:66.4%;--size:22px;--czas:10s;--start:-5.4s;--bok:55px;--pozycja:31%">★</span>
+<span style="--x:70.6%;--size:27px;--czas:18s;--start:-17.1s;--bok:62px;--pozycja:47%">★</span>
+<span style="--x:74.7%;--size:16px;--czas:14s;--start:-5.4s;--bok:46px;--pozycja:18%">✧</span>
+<span style="--x:78.9%;--size:22px;--czas:18s;--start:-7.7s;--bok:-71px;--pozycja:63%">★</span>
+<span style="--x:83.0%;--size:22px;--czas:19s;--start:-17.9s;--bok:20px;--pozycja:64%">★</span>
+<span style="--x:87.2%;--size:27px;--czas:16s;--start:-0.1s;--bok:53px;--pozycja:81%">✧</span>
+<span style="--x:91.3%;--size:30px;--czas:15s;--start:-9.0s;--bok:-27px;--pozycja:83%">✦</span>
+<span style="--x:95.5%;--size:21px;--czas:18s;--start:-15.5s;--bok:56px;--pozycja:34%">✦</span></div>
+<main>
+  <h1>🎄 Świąteczna misja</h1>
+  <p>Jeden kadr zdradzi, gdzie szukać prezentu.</p>
+  <details>
+    <summary><span class="odslon">Odsłoń wskazówkę</span><span class="ukryj">Ukryj wskazówkę</span></summary>
+    <img hidden alt="Zdjęcie z podpowiedzią, gdzie szukać prezentu">
+    <p hidden class="blad" role="status">Nie udało się wyświetlić zdjęcia.</p>
+  </details>
+</main>
+<script>
+  const wskazowka = document.querySelector('details');
+  const zdjecie = wskazowka.querySelector('img');
+  const blad = wskazowka.querySelector('.blad');
+
+  zdjecie.addEventListener('load', () => { zdjecie.hidden = false; });
+  zdjecie.addEventListener('error', () => { blad.hidden = false; });
+  wskazowka.addEventListener('toggle', () => {
+    if (wskazowka.open && !zdjecie.hasAttribute('src')) {
+      zdjecie.src = 'zdjecie-1.jpg';
+    }
+  });
+</script>
+</body>
+</html>
